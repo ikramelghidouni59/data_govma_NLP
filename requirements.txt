@@ -1,0 +1,14 @@
+requests
+pandas
+numpy
+matplotlib
+beautifulsoup4
+pypdf
+python-docx
+nltk
+spacy
+textblob
+pyspellchecker
+wordcloud
+scikit-learn
+gensim
